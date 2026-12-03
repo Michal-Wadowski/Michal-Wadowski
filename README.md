@@ -10,6 +10,8 @@ including Spring Boot microservices serving millions of users.
 - I write tests first. TDD and clean, maintainable code are how I work by default, and I like convincing teammates to try it.
 - After hours I build hardware: microcontrollers, sensors, radio receivers and a CNC machine with a wooden frame.
 
+<a href="https://github.com/Michal-Wadowski/Michal-Wadowski/raw/main/Michal-Wadowski-CV.pdf"><img src="images/cv-button.svg" alt="Curriculum Vitae (PDF)" width="226"></a>
+
 ---
 
 ## Tech I work with

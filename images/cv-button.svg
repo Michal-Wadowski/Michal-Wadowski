@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="226" height="40" viewBox="0 0 226 40" role="img" aria-label="Curriculum Vitae (PDF)">
+  <title>Curriculum Vitae (PDF)</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e293b"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f89820"/>
+      <stop offset="1" stop-color="#e76f00"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="225" height="39" rx="20" fill="url(#bg)" stroke="#334155"/>
+
+  <g transform="translate(16 9)">
+    <path d="M0 2 a2 2 0 0 1 2 -2 h10 l6 6 v14 a2 2 0 0 1 -2 2 h-14 a2 2 0 0 1 -2 -2 z" fill="#f8fafc"/>
+    <path d="M12 0 v4 a2 2 0 0 0 2 2 h4 z" fill="#cbd5e1"/>
+    <rect x="3" y="10" width="10" height="2" rx="1" fill="#94a3b8"/>
+    <rect x="3" y="14" width="12" height="2" rx="1" fill="#94a3b8"/>
+  </g>
+
+  <text x="44" y="25.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">Curriculum Vitae</text>
+
+  <g transform="translate(205 20)">
+    <circle r="12" fill="url(#accent)"/>
+    <path d="M0 -6 v9 M-4 -1 l4 4 l4 -4 M-5 6 h10" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+</svg>
