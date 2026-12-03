@@ -97,8 +97,14 @@ Bigger programs pushed me to C++, and in 2009, while still at university, I got 
 
 - MSc in Computer Science, University of Warmia and Mazury in Olsztyn
 - [Professional Scrum Developer I](https://www.credly.com/badges/53972ed7-a826-44ad-8afd-bacaac02b66e) (Scrum.org)
-- AI Devs (2025): LLM apps, AI agents, RAG, MCP
+- [AI_devs 3: Agents Reloaded](https://credsverse.com/credentials/3db82592-ad16-413b-943e-faf31941f4e4?preview=1) (AI_devs, 2025): LLM apps, AI agents, RAG, MCP
 - Clean Code in Java, TDD in practice, DDD refactoring, Spring Cloud microservices
+
+<p>
+  <a href="https://www.credly.com/badges/53972ed7-a826-44ad-8afd-bacaac02b66e"><img src="images/psd-i-badge.png" alt="Professional Scrum Developer I badge" height="140"></a>
+  &nbsp;
+  <a href="https://credsverse.com/credentials/3db82592-ad16-413b-943e-faf31941f4e4?preview=1"><img src="images/ai-devs-3-certificate.png" alt="AI_devs 3: Agents Reloaded certificate" height="140"></a>
+</p>
 
 ---
 
