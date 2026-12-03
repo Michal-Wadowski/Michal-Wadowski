@@ -1,3 +1,5 @@
+<img src="images/banner.png" alt="Michał Wadowski - Senior Java Developer" width="100%">
+
 # Hi, I'm Michał
 **Senior Java / Spring Boot backend developer** from Warsaw, Poland.
 I've been writing software professionally since 2009, mostly Java backend in recent years,
